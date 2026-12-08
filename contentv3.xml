@@ -83,7 +83,7 @@
    <unicode value="Unité"></unicode>
   </list>
   <string role="key" value="_name"></string>
-  <unicode value="TP_Telescope_Motorise1"></unicode>
+  <unicode value="TP_Telescope_Motorise"></unicode>
   <string role="key" value="_nextIdeviceId"></string>
   <int value="25"></int>
   <string role="key" value="_nextNodeId"></string>
@@ -165,7 +165,7 @@
                <instance class="exe.engine.field.TextField">
                 <dictionary>
                  <string role="key" value="_id"></string>
-                 <int value="255"></int>
+                 <int value="302"></int>
                  <string role="key" value="_idevice"></string>
                  <none></none>
                  <string role="key" value="_instruc"></string>
@@ -179,7 +179,7 @@
                 </dictionary>
                </instance>
                <string role="key" value="_id"></string>
-               <unicode value="0_0_0.0"></unicode>
+               <unicode value="0_0_0.4"></unicode>
                <string role="key" value="_imageResource"></string>
                <instance class="exe.engine.resource.Resource" reference="5">
                 <dictionary>
@@ -190,7 +190,7 @@
                  <string role="key" value="_storageName"></string>
                  <string value="logo_lycee_2026.png"></string>
                  <string role="key" value="_userName"></string>
-                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                  <string role="key" value="checksum"></string>
                  <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                  <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -217,7 +217,7 @@
                <instance class="exe.engine.field.TextField">
                 <dictionary>
                  <string role="key" value="_id"></string>
-                 <int value="268"></int>
+                 <int value="310"></int>
                  <string role="key" value="_idevice"></string>
                  <none></none>
                  <string role="key" value="_instruc"></string>
@@ -231,7 +231,7 @@
                 </dictionary>
                </instance>
                <string role="key" value="_id"></string>
-               <unicode value="0_0_0.1"></unicode>
+               <unicode value="0_0_0.5"></unicode>
                <string role="key" value="_imageResource"></string>
                <instance class="exe.engine.resource.Resource" reference="6">
                 <dictionary>
@@ -240,11 +240,11 @@
                  <string role="key" value="_package"></string>
                  <reference key="2"></reference>
                  <string role="key" value="_storageName"></string>
-                 <string value="telescope.jpg"></string>
+                 <string value="Nouveau_logo.JPG"></string>
                  <string role="key" value="_userName"></string>
-                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\telescope.jpg"></string>
+                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
                  <string role="key" value="checksum"></string>
-                 <string value="d953617e16fc89f8f05002e2525fe298"></string>
+                 <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
                  <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                  <int value="2"></int>
                  <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -269,7 +269,7 @@
                <instance class="exe.engine.field.TextField">
                 <dictionary>
                  <string role="key" value="_id"></string>
-                 <int value="283"></int>
+                 <int value="322"></int>
                  <string role="key" value="_idevice"></string>
                  <none></none>
                  <string role="key" value="_instruc"></string>
@@ -283,7 +283,7 @@
                 </dictionary>
                </instance>
                <string role="key" value="_id"></string>
-               <unicode value="0_0_0.3"></unicode>
+               <unicode value="0_0_0.6"></unicode>
                <string role="key" value="_imageResource"></string>
                <instance class="exe.engine.resource.Resource" reference="7">
                 <dictionary>
@@ -292,11 +292,11 @@
                  <string role="key" value="_package"></string>
                  <reference key="2"></reference>
                  <string role="key" value="_storageName"></string>
-                 <string value="Nouveau_logo.JPG"></string>
+                 <string value="telescope.jpg"></string>
                  <string role="key" value="_userName"></string>
-                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\telescope.jpg"></string>
                  <string role="key" value="checksum"></string>
-                 <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
+                 <string value="d953617e16fc89f8f05002e2525fe298"></string>
                  <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                  <int value="2"></int>
                  <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -323,7 +323,7 @@
           <string role="key" value="intlinks_to_anchors"></string>
           <dictionary></dictionary>
           <string role="key" value="nextImageId"></string>
-          <int value="4"></int>
+          <int value="7"></int>
           <string role="key" value="parentNode"></string>
           <reference key="4"></reference>
          </dictionary>
@@ -494,7 +494,7 @@
                <instance class="exe.engine.field.TextField">
                 <dictionary>
                  <string role="key" value="_id"></string>
-                 <int value="269"></int>
+                 <int value="323"></int>
                  <string role="key" value="_idevice"></string>
                  <none></none>
                  <string role="key" value="_instruc"></string>
@@ -508,7 +508,7 @@
                 </dictionary>
                </instance>
                <string role="key" value="_id"></string>
-               <unicode value="2_2_0.0"></unicode>
+               <unicode value="2_2_0.1"></unicode>
                <string role="key" value="_imageResource"></string>
                <instance class="exe.engine.resource.Resource" reference="12">
                 <dictionary>
@@ -519,7 +519,7 @@
                  <string role="key" value="_storageName"></string>
                  <string value="TP_Telescope_Schemas_a_Decouper.pdf"></string>
                  <string role="key" value="_userName"></string>
-                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\TP_Telescope_Schemas_a_Decouper.pdf"></string>
+                 <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\TP_Telescope_Schemas_a_Decouper.pdf"></string>
                  <string role="key" value="checksum"></string>
                  <string value="a32fed6e34593d7bce15f48317e1de71"></string>
                  <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -548,7 +548,7 @@
           <string role="key" value="intlinks_to_anchors"></string>
           <dictionary></dictionary>
           <string role="key" value="nextImageId"></string>
-          <int value="1"></int>
+          <int value="2"></int>
           <string role="key" value="parentNode"></string>
           <reference key="4"></reference>
          </dictionary>
@@ -758,7 +758,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="256"></int>
+                    <int value="303"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -772,7 +772,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="4_4_0.0"></unicode>
+                  <unicode value="4_4_0.3"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="18">
                    <dictionary>
@@ -783,7 +783,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="logo_lycee_2026.png"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                     <string role="key" value="checksum"></string>
                     <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -810,7 +810,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="282"></int>
+                    <int value="311"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -824,7 +824,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="4_4_0.2"></unicode>
+                  <unicode value="4_4_0.4"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="19">
                    <dictionary>
@@ -835,7 +835,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="Nouveau_logo.JPG"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
                     <string role="key" value="checksum"></string>
                     <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -864,7 +864,7 @@
              <string role="key" value="intlinks_to_anchors"></string>
              <dictionary></dictionary>
              <string role="key" value="nextImageId"></string>
-             <int value="3"></int>
+             <int value="5"></int>
              <string role="key" value="parentNode"></string>
              <reference key="17"></reference>
             </dictionary>
@@ -1159,7 +1159,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="257"></int>
+                       <int value="304"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1173,7 +1173,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="7_7_0.0"></unicode>
+                     <unicode value="7_7_0.3"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="27">
                       <dictionary>
@@ -1184,7 +1184,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="logo_lycee_2026.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1211,7 +1211,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="281"></int>
+                       <int value="312"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1225,7 +1225,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="7_7_0.2"></unicode>
+                     <unicode value="7_7_0.4"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="28">
                       <dictionary>
@@ -1236,7 +1236,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="Nouveau_logo.JPG"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
                        <string role="key" value="checksum"></string>
                        <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1265,7 +1265,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="3"></int>
+                <int value="5"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="26"></reference>
                </dictionary>
@@ -1351,7 +1351,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="244"></int>
+                       <int value="291"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1365,7 +1365,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="8_8_0.0"></unicode>
+                     <unicode value="8_8_0.3"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="31">
                       <dictionary>
@@ -1376,7 +1376,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="diametre_focale.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\diametre_focale.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\diametre_focale.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="ba2fb6b799fa49b9bb34c8c71105714f"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1403,7 +1403,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="266"></int>
+                       <int value="320"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1417,7 +1417,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="8_8_0.1"></unicode>
+                     <unicode value="8_8_0.4"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="32">
                       <dictionary>
@@ -1428,7 +1428,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="schema_cassegrain_a_completer.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\schema_cassegrain_a_completer.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\schema_cassegrain_a_completer.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="34dd1401109271c8cfa7056905fa7f9b"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1455,7 +1455,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="267"></int>
+                       <int value="321"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1469,7 +1469,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="8_8_0.2"></unicode>
+                     <unicode value="8_8_0.5"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="33">
                       <dictionary>
@@ -1480,7 +1480,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="schema_newton_a_completer.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\schema_newton_a_completer.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\schema_newton_a_completer.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="0a3a3b32966c315024a349b05fceed58"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1509,7 +1509,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="3"></int>
+                <int value="6"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="26"></reference>
                </dictionary>
@@ -1596,7 +1596,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="245"></int>
+                       <int value="292"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1610,7 +1610,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="9_9_0.0"></unicode>
+                     <unicode value="9_9_0.1"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="36">
                       <dictionary>
@@ -1621,7 +1621,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="diametre_focale.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\diametre_focale.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\diametre_focale.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="ba2fb6b799fa49b9bb34c8c71105714f"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1650,7 +1650,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="1"></int>
+                <int value="2"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="26"></reference>
                </dictionary>
@@ -1868,7 +1868,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="258"></int>
+                       <int value="305"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1882,7 +1882,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="11_11_0.0"></unicode>
+                     <unicode value="11_11_0.4"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="42">
                       <dictionary>
@@ -1893,7 +1893,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="logo_lycee_2026.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1920,7 +1920,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="265"></int>
+                       <int value="313"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1934,7 +1934,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="11_11_0.1"></unicode>
+                     <unicode value="11_11_0.5"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="43">
                       <dictionary>
@@ -1943,11 +1943,11 @@
                        <string role="key" value="_package"></string>
                        <reference key="2"></reference>
                        <string role="key" value="_storageName"></string>
-                       <string value="repere_astre_original.png"></string>
+                       <string value="Nouveau_logo.JPG"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\repere_astre_original.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
                        <string role="key" value="checksum"></string>
-                       <string value="c97dc4a4467a253d745609806735a266"></string>
+                       <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                        <int value="2"></int>
                        <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1972,7 +1972,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="280"></int>
+                       <int value="319"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -1986,7 +1986,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="11_11_0.3"></unicode>
+                     <unicode value="11_11_0.6"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="44">
                       <dictionary>
@@ -1995,11 +1995,11 @@
                        <string role="key" value="_package"></string>
                        <reference key="2"></reference>
                        <string role="key" value="_storageName"></string>
-                       <string value="Nouveau_logo.JPG"></string>
+                       <string value="repere_astre_original.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\repere_astre_original.png"></string>
                        <string role="key" value="checksum"></string>
-                       <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
+                       <string value="c97dc4a4467a253d745609806735a266"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                        <int value="2"></int>
                        <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -2026,7 +2026,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="4"></int>
+                <int value="7"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="41"></reference>
                </dictionary>
@@ -2093,7 +2093,17 @@
                 <string role="key" value="anchors_linked_from_fields"></string>
                 <dictionary></dictionary>
                 <string role="key" value="content_w_resourcePaths"></string>
-                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:14pt;line-height:1.55;color:#000000&quot;&gt;&lt;h2 style=&quot;color:#0000ff;font-size:24pt;font-weight:bold;margin:30px 0 18px&quot;&gt;Monture azimutale&lt;/h2&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;5&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Réaliser les essais ci-dessous, puis expliquer pourquoi les deux moteurs sont nécessaires pour conserver l’astre au centre de l’oculaire.&lt;/li&gt;&lt;/ol&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;&lt;strong style=&quot;font-size:18pt;color:#ff6600&quot;&gt;a. Observer les mouvements en accéléré.&lt;/strong&gt; Activer les deux moteurs et lancer le suivi accéléré. Observer les vitesses de M1 (azimut) et M2 (élévation) pendant la montée puis la descente de l’astre. Les vitesses restent-elles constantes ? Les deux moteurs tournent-ils toujours à la même vitesse ?&lt;/p&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;&lt;strong style=&quot;font-size:18pt;color:#ff6600&quot;&gt;b. Observer l’oculaire à vitesse réelle.&lt;/strong&gt; Sélectionner Jupiter, choisir un grossissement élevé et passer en « ×1 · temps réel ». Vérifier que la simulation tourne et cliquer sur « Centrer l’astre ». Couper uniquement M1 en laissant M2 actif. Observer l’astre pendant 30 à 60 secondes et décrire son déplacement dans l’oculaire. Réactiver M1 et recentrer l’astre. Refaire l’essai en coupant uniquement M2. Terminer en réactivant les deux moteurs et en recentrant l’astre.&lt;/p&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;&lt;strong style=&quot;font-size:18pt;color:#ff6600&quot;&gt;c. Identifier les deux rotations.&lt;/strong&gt; Pour M1, quelle partie de la monture tourne par rapport au socle, et autour d’un axe de quelle direction ? Pour M2, quelle pièce tourne par rapport au bras, et autour d’un axe de quelle direction ? Quel angle de pointage chaque moteur permet-il de modifier ?&lt;/p&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;&lt;a href=&quot;resources/azimutale.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;↗ Ouvrir le simulateur azimutal en grand&lt;/a&gt;&lt;/p&gt;&lt;iframe src=&quot;resources/azimutale.html&quot; title=&quot;Simulateur azimutal&quot; width=&quot;100%&quot; height=&quot;1050&quot; loading=&quot;lazy&quot; style=&quot;border:0;display:block;width:100%;background:#e8f1f7&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;"></unicode>
+                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family: Helvetica,Arial,sans-serif; font-size: 14pt; line-height: 1.55; color: #000000;&quot;&gt;
+&lt;h2 style=&quot;color: #0000ff; font-size: 24pt; font-weight: bold; margin: 30px 0 18px;&quot;&gt;Monture azimutale&lt;/h2&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé, à réaliser sur le simulateur ci-dessous.&lt;/p&gt;
+&lt;ol start=&quot;5&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Réaliser les essais ci-dessous, puis expliquer pourquoi les deux moteurs sont nécessaires pour conserver l’astre au centre de l’oculaire.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;&lt;strong style=&quot;font-size: 18pt; color: #ff6600;&quot;&gt;a. Observer les mouvements en accéléré.&lt;/strong&gt; Activer les deux moteurs et lancer le suivi accéléré. Observer les vitesses de &lt;strong&gt;M1&lt;/strong&gt; (azimut) et&lt;strong&gt; M2&lt;/strong&gt; (élévation) pendant la montée puis la descente de l’astre. Les vitesses restent-elles constantes ? Les deux moteurs tournent-ils toujours à la même vitesse ?&lt;/p&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;&lt;strong style=&quot;font-size: 18pt; color: #ff6600;&quot;&gt;b. Observer l’oculaire à vitesse réelle.&lt;/strong&gt; Sélectionner &lt;em&gt;&lt;strong&gt;Jupiter&lt;/strong&gt;&lt;/em&gt;, choisir un grossissement élevé et passer en « ×1 · temps réel ». Vérifier que la simulation tourne et cliquer sur « Centrer l’astre ». Couper uniquement &lt;strong&gt;M1&lt;/strong&gt; en laissant M2 actif. Observer l’astre pendant 30 à 60 secondes et décrire son déplacement dans l’oculaire. Réactiver &lt;strong&gt;M1&lt;/strong&gt; et recentrer l’astre. Refaire l’essai en coupant uniquement &lt;strong&gt;M2&lt;/strong&gt;. Terminer en réactivant les deux moteurs et en recentrant l’astre.&lt;/p&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;&lt;strong style=&quot;font-size: 18pt; color: #ff6600;&quot;&gt;c. Identifier les deux rotations.&lt;/strong&gt; Pour &lt;strong&gt;M1&lt;/strong&gt;, quelle partie de la monture tourne par rapport au socle, et autour d’un axe de quelle direction ? Pour &lt;strong&gt;M2&lt;/strong&gt;, quelle pièce tourne par rapport au bras, et autour d’un axe de quelle direction ? Quel angle de pointage chaque moteur permet-il de modifier ?&lt;/p&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;&lt;a href=&quot;resources/azimutale.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;↗ Ouvrir le simulateur azimutal en grand&lt;/a&gt;&lt;/p&gt;
+&lt;iframe width=&quot;100%&quot; height=&quot;1050&quot; style=&quot;border: 0; display: block; width: 100%; background: #e8f1f7;&quot; src=&quot;resources/azimutale.html&quot; title=&quot;Simulateur azimutal&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
                 <int value="4"></int>
                 <string role="key" value="exe.engine.field.FieldWithResources.persistenceVersion"></string>
@@ -2113,7 +2123,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="239"></int>
+                       <int value="286"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2127,7 +2137,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="12_12_0.0"></unicode>
+                     <unicode value="12_12_0.2"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="47">
                       <dictionary>
@@ -2138,7 +2148,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="azimutale.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\azimutale.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\azimutale.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="05bf01a90197b532aa0f3bbb0294fa78"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2165,7 +2175,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="240"></int>
+                       <int value="287"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2179,7 +2189,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="12_12_0.1"></unicode>
+                     <unicode value="12_12_0.3"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="48">
                       <dictionary>
@@ -2190,7 +2200,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="azimutale.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\azimutale.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\azimutale.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="05bf01a90197b532aa0f3bbb0294fa78"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2219,7 +2229,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="2"></int>
+                <int value="4"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="41"></reference>
                </dictionary>
@@ -2285,7 +2295,14 @@
                 <string role="key" value="anchors_linked_from_fields"></string>
                 <dictionary></dictionary>
                 <string role="key" value="content_w_resourcePaths"></string>
-                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:14pt;line-height:1.55;color:#000000&quot;&gt;&lt;h2 style=&quot;color:#0000ff;font-size:24pt;font-weight:bold;margin:30px 0 18px&quot;&gt;Monture équatoriale&lt;/h2&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;6&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Lancer le suivi accéléré. Repérer l’axe polaire et l’axe de déclinaison. Observer le moteur de suivi, puis modifier manuellement la déclinaison et regarder l’oculaire. Utiliser « Centrer l’astre ». Expliquer pourquoi, dans le modèle étudié et pour un astre à déclinaison constante, un seul axe motorisé suffit une fois la monture correctement orientée et réglée.&lt;/li&gt;&lt;/ol&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;&lt;a href=&quot;resources/equatoriale.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;↗ Ouvrir le simulateur équatorial en grand&lt;/a&gt;&lt;/p&gt;&lt;iframe src=&quot;resources/equatoriale.html&quot; title=&quot;Simulateur équatorial&quot; width=&quot;100%&quot; height=&quot;1080&quot; loading=&quot;lazy&quot; style=&quot;border:0;display:block;width:100%;background:#e8f1f7&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;"></unicode>
+                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family: Helvetica,Arial,sans-serif; font-size: 14pt; line-height: 1.55; color: #000000;&quot;&gt;
+&lt;h2 style=&quot;color: #0000ff; font-size: 24pt; font-weight: bold; margin: 30px 0 18px;&quot;&gt;Monture équatoriale&lt;/h2&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé, à réaliser sur le simulateur ci-dessous.&lt;/p&gt;
+&lt;ol start=&quot;6&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Lancer le suivi accéléré. Repérer l’axe polaire et l’axe de déclinaison. Observer le moteur de suivi, puis modifier manuellement la déclinaison et regarder l’oculaire. Utiliser « Centrer l’astre ». Expliquer pourquoi, dans le modèle étudié et pour un astre à déclinaison constante, un seul axe motorisé suffit une fois la monture correctement orientée et réglée.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;&lt;a href=&quot;resources/equatoriale.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;↗ Ouvrir le simulateur équatorial en grand&lt;/a&gt;&lt;/p&gt;
+&lt;iframe width=&quot;100%&quot; height=&quot;1080&quot; style=&quot;border: 0; display: block; width: 100%; background: #e8f1f7;&quot; src=&quot;resources/equatoriale.html&quot; title=&quot;Simulateur équatorial&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
                 <int value="4"></int>
                 <string role="key" value="exe.engine.field.FieldWithResources.persistenceVersion"></string>
@@ -2305,7 +2322,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="251"></int>
+                       <int value="298"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2319,7 +2336,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="13_13_0.0"></unicode>
+                     <unicode value="13_13_0.2"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="51">
                       <dictionary>
@@ -2330,7 +2347,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="equatoriale.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\equatoriale.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\equatoriale.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="4349d5b916be8df24e8fbca5d4ccbfcd"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2357,7 +2374,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="252"></int>
+                       <int value="299"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2371,7 +2388,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="13_13_0.1"></unicode>
+                     <unicode value="13_13_0.3"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="52">
                       <dictionary>
@@ -2382,7 +2399,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="equatoriale.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\equatoriale.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\equatoriale.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="4349d5b916be8df24e8fbca5d4ccbfcd"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2411,7 +2428,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="2"></int>
+                <int value="4"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="41"></reference>
                </dictionary>
@@ -2497,7 +2514,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="271"></int>
+                       <int value="325"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2511,7 +2528,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="14_14_0.0"></unicode>
+                     <unicode value="14_14_0.1"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="55">
                       <dictionary>
@@ -2522,7 +2539,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="trajectoires_q7.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\trajectoires_q7.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\trajectoires_q7.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="c0e2ee88c08d20eb7c8889de34382872"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2551,7 +2568,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="1"></int>
+                <int value="2"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="41"></reference>
                </dictionary>
@@ -2616,7 +2633,14 @@
                 <string role="key" value="anchors_linked_from_fields"></string>
                 <dictionary></dictionary>
                 <string role="key" value="content_w_resourcePaths"></string>
-                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:14pt;line-height:1.55;color:#000000&quot;&gt;&lt;h2 style=&quot;color:#0000ff;font-size:24pt;font-weight:bold;margin:30px 0 18px&quot;&gt;Calculer une vitesse de référence&lt;/h2&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;8&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;En prenant l’approximation &lt;strong&gt;un tour en 24 h&lt;/strong&gt;, calculer la vitesse angulaire sidérale de référence en &lt;strong&gt;°/s&lt;/strong&gt;, puis en &lt;strong&gt;tr/min&lt;/strong&gt;. Indiquer autour de quel axe cette référence décrit directement le suivi d’un astre lointain sur une monture équatoriale.&lt;/li&gt;&lt;/ol&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;Les trajectoires demandées à la question 7 sont celles de points du mécanisme. Elles sont distinctes du parcours de l’astre dans le ciel.&lt;/p&gt;&lt;/div&gt;"></unicode>
+                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family: Helvetica,Arial,sans-serif; font-size: 14pt; line-height: 1.55; color: #000000;&quot;&gt;
+&lt;h2 style=&quot;color: #0000ff; font-size: 24pt; font-weight: bold; margin: 30px 0 18px;&quot;&gt;Calculer une vitesse de référence&lt;/h2&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
+&lt;ol start=&quot;8&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;En prenant l’approximation &quot;&lt;strong&gt;la Terre fait&lt;/strong&gt; &lt;strong&gt;un tour sur elle-même en 24 h&quot;&lt;/strong&gt;, calculer la vitesse angulaire sidérale de référence en &lt;strong&gt;°/s&lt;/strong&gt;, puis en &lt;strong&gt;tr/min&lt;/strong&gt;. Indiquer autour de quel axe cette référence décrit directement le suivi d’un astre lointain sur une monture équatoriale.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;Les trajectoires demandées à la question 7 sont celles de points du mécanisme. Elles sont distinctes du parcours de l’astre dans le ciel.&lt;/p&gt;
+&lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
                 <int value="4"></int>
                 <string role="key" value="exe.engine.field.FieldWithResources.persistenceVersion"></string>
@@ -2753,7 +2777,7 @@
 &lt;/figure&gt;
 &lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
 &lt;ol start=&quot;9&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
-&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Associer les motoréducteurs 1 et 2 du &lt;strong&gt;schéma C&lt;/strong&gt; aux mouvements de la monture.&lt;/li&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Identifier les motoréducteurs 1 et 2 du &lt;strong&gt;schéma C&lt;/strong&gt; aux mouvements de la monture.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
@@ -2775,7 +2799,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="238"></int>
+                       <int value="285"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2789,7 +2813,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="16_16_0.0"></unicode>
+                     <unicode value="16_16_0.5"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="61">
                       <dictionary>
@@ -2800,7 +2824,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="axes.jpg"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\axes.jpg"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\axes.jpg"></string>
                        <string role="key" value="checksum"></string>
                        <string value="1e2eaca9e8c6d8a6ea58ede4e2c73d38"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2827,7 +2851,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="259"></int>
+                       <int value="306"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2841,7 +2865,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="16_16_0.1"></unicode>
+                     <unicode value="16_16_0.6"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="62">
                       <dictionary>
@@ -2852,7 +2876,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="logo_lycee_2026.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2879,7 +2903,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="263"></int>
+                       <int value="314"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2893,7 +2917,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="16_16_0.2"></unicode>
+                     <unicode value="16_16_0.7"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="63">
                       <dictionary>
@@ -2902,9 +2926,61 @@
                        <string role="key" value="_package"></string>
                        <reference key="2"></reference>
                        <string role="key" value="_storageName"></string>
+                       <string value="Nouveau_logo.JPG"></string>
+                       <string role="key" value="_userName"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
+                       <string role="key" value="checksum"></string>
+                       <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
+                       <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
+                       <int value="2"></int>
+                       <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
+                       <int value="2"></int>
+                       <string role="key" value="warningMsg"></string>
+                       <string value=""></string>
+                      </dictionary>
+                     </instance>
+                     <string role="key" value="_parent"></string>
+                     <reference key="59"></reference>
+                     <string role="key" value="_thumbnailResource"></string>
+                     <none></none>
+                     <string role="key" value="exe.engine.galleryidevice.GalleryImage.persistenceVersion"></string>
+                     <int value="3"></int>
+                     <string role="key" value="makeThumbnail"></string>
+                     <bool value="0"></bool>
+                    </dictionary>
+                   </instance>
+                   <instance class="exe.engine.galleryidevice.GalleryImage">
+                    <dictionary>
+                     <string role="key" value="_caption"></string>
+                     <instance class="exe.engine.field.TextField">
+                      <dictionary>
+                       <string role="key" value="_id"></string>
+                       <int value="317"></int>
+                       <string role="key" value="_idevice"></string>
+                       <none></none>
+                       <string role="key" value="_instruc"></string>
+                       <string value=""></string>
+                       <string role="key" value="_name"></string>
+                       <string value=""></string>
+                       <string role="key" value="content"></string>
+                       <string value=""></string>
+                       <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
+                       <int value="4"></int>
+                      </dictionary>
+                     </instance>
+                     <string role="key" value="_id"></string>
+                     <unicode value="16_16_0.8"></unicode>
+                     <string role="key" value="_imageResource"></string>
+                     <instance class="exe.engine.resource.Resource" reference="64">
+                      <dictionary>
+                       <string role="key" value="_idevice"></string>
+                       <reference key="58"></reference>
+                       <string role="key" value="_package"></string>
+                       <reference key="2"></reference>
+                       <string role="key" value="_storageName"></string>
                        <string value="presentation_motoreducteur.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\presentation_motoreducteur.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\presentation_motoreducteur.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="6af214e553006157d2f37e3292675c99"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -2931,7 +3007,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="264"></int>
+                       <int value="318"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -2945,59 +3021,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="16_16_0.3"></unicode>
-                     <string role="key" value="_imageResource"></string>
-                     <instance class="exe.engine.resource.Resource" reference="64">
-                      <dictionary>
-                       <string role="key" value="_idevice"></string>
-                       <reference key="58"></reference>
-                       <string role="key" value="_package"></string>
-                       <reference key="2"></reference>
-                       <string role="key" value="_storageName"></string>
-                       <string value="reducteur_sans_carter.png"></string>
-                       <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\reducteur_sans_carter.png"></string>
-                       <string role="key" value="checksum"></string>
-                       <string value="b4a02ef4867181e0071e837eaf6c84e5"></string>
-                       <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
-                       <int value="2"></int>
-                       <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
-                       <int value="2"></int>
-                       <string role="key" value="warningMsg"></string>
-                       <string value=""></string>
-                      </dictionary>
-                     </instance>
-                     <string role="key" value="_parent"></string>
-                     <reference key="59"></reference>
-                     <string role="key" value="_thumbnailResource"></string>
-                     <none></none>
-                     <string role="key" value="exe.engine.galleryidevice.GalleryImage.persistenceVersion"></string>
-                     <int value="3"></int>
-                     <string role="key" value="makeThumbnail"></string>
-                     <bool value="0"></bool>
-                    </dictionary>
-                   </instance>
-                   <instance class="exe.engine.galleryidevice.GalleryImage">
-                    <dictionary>
-                     <string role="key" value="_caption"></string>
-                     <instance class="exe.engine.field.TextField">
-                      <dictionary>
-                       <string role="key" value="_id"></string>
-                       <int value="278"></int>
-                       <string role="key" value="_idevice"></string>
-                       <none></none>
-                       <string role="key" value="_instruc"></string>
-                       <string value=""></string>
-                       <string role="key" value="_name"></string>
-                       <string value=""></string>
-                       <string role="key" value="content"></string>
-                       <string value=""></string>
-                       <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
-                       <int value="4"></int>
-                      </dictionary>
-                     </instance>
-                     <string role="key" value="_id"></string>
-                     <unicode value="16_16_0.4"></unicode>
+                     <unicode value="16_16_0.9"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="65">
                       <dictionary>
@@ -3006,11 +3030,11 @@
                        <string role="key" value="_package"></string>
                        <reference key="2"></reference>
                        <string role="key" value="_storageName"></string>
-                       <string value="Nouveau_logo.JPG"></string>
+                       <string value="reducteur_sans_carter.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\reducteur_sans_carter.png"></string>
                        <string role="key" value="checksum"></string>
-                       <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
+                       <string value="b4a02ef4867181e0071e837eaf6c84e5"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                        <int value="2"></int>
                        <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -3037,7 +3061,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="5"></int>
+                <int value="10"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="60"></reference>
                </dictionary>
@@ -3106,7 +3130,25 @@
                 <string role="key" value="anchors_linked_from_fields"></string>
                 <dictionary></dictionary>
                 <string role="key" value="content_w_resourcePaths"></string>
-                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:14pt;line-height:1.55;color:#000000&quot;&gt;&lt;h2 style=&quot;color:#0000ff;font-size:24pt;font-weight:bold;margin:30px 0 18px&quot;&gt;Calculer le rapport de réduction&lt;/h2&gt;&lt;figure style=&quot;margin:18px auto;text-align:center&quot;&gt;&lt;img src=&quot;resources/chaine.jpg&quot; alt=&quot;Schéma D — Transmission réelle et nombres de dents.&quot; style=&quot;width:780px;max-width:100%;height:auto;max-width:100%;height:auto&quot;&gt;&lt;figcaption style=&quot;font-size:12pt;color:#555;text-align:center;margin-top:8px&quot;&gt;Schéma D — Transmission réelle et nombres de dents.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;10&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Quel est le motoréducteur représenté sur le schéma cinématique du &lt;strong&gt;schéma D&lt;/strong&gt; ?&lt;/li&gt;&lt;/ol&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;Les deux chaînes cinématiques, &lt;strong&gt;&lt;em&gt;azimutale&lt;/em&gt;&lt;/strong&gt; et &lt;strong&gt;&lt;em&gt;altitudinale&lt;/em&gt;&lt;/strong&gt;, sont identiques.&lt;/p&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;11&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;À l’aide du cours « Transmission de mouvements », écrire le rapport &lt;strong&gt;r = N₇ / Nₘ&lt;/strong&gt; en fonction des nombres de dents, puis le calculer. Donner également le facteur de réduction &lt;strong&gt;Nₘ / N₇&lt;/strong&gt; et préciser le sens de rotation de la sortie par rapport au moteur. Expliquer pourquoi deux roues solidaires d’un même arbre ont la même vitesse.&lt;/li&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Dans le &lt;strong&gt;cas où&lt;/strong&gt; la roue 7 doit tourner à la vitesse trouvée à la question 8, calculer la vitesse du moteur nécessaire. Préciser pourquoi cette valeur ne doit pas être interprétée comme une vitesse constante des deux moteurs pendant tout suivi azimutal.&lt;/li&gt;&lt;/ol&gt;&lt;details style=&quot;padding:10px 0;margin:18px 0;border:0&quot;&gt;&lt;summary style=&quot;font-size:18pt;color:#0000ff;font-weight:bold;cursor:pointer&quot;&gt;Repères pour lire le schéma&lt;/summary&gt;&lt;p style=&quot;font-size:18pt;color:#ff6600;text-align:center;font-weight:bold;margin:24px 0&quot;&gt;Les contacts sont : M → 1 ; 1′ → 2 ; 2′ → 3 ; 3′ → 4 ; 4′ → 5 ; 5′ → 6 ; 6′ → 7. Les roues 1 et 1′, puis 2 et 2′, etc., sont solidaires. Les vitesses sont prises en valeur absolue dans le calcul du rapport ; le sens est étudié séparément.&lt;/p&gt;&lt;/details&gt;&lt;/div&gt;"></unicode>
+                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family: Helvetica,Arial,sans-serif; font-size: 14pt; line-height: 1.55; color: #000000;&quot;&gt;
+&lt;h2 style=&quot;color: #0000ff; font-size: 24pt; font-weight: bold; margin: 30px 0 18px;&quot;&gt;Calculer le rapport de réduction&lt;/h2&gt;
+&lt;figure style=&quot;margin: 18px auto; text-align: center;&quot;&gt;&lt;img src=&quot;resources/chaine.jpg&quot; alt=&quot;Schéma D — Transmission réelle et nombres de dents.&quot; style=&quot;width: 780px; max-width: 100%; height: auto;&quot; /&gt;
+&lt;figcaption style=&quot;font-size: 12pt; color: #555; text-align: center; margin-top: 8px;&quot;&gt;Schéma D — Transmission réelle et nombres de dents.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
+&lt;ol start=&quot;10&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Quel est le motoréducteur représenté sur le schéma cinématique du &lt;strong&gt;schéma D&lt;/strong&gt; ?&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;Les deux chaînes cinématiques, &lt;strong&gt;&lt;em&gt;azimutale&lt;/em&gt;&lt;/strong&gt; et &lt;strong&gt;&lt;em&gt;altitudinale&lt;/em&gt;&lt;/strong&gt;, sont identiques.&lt;/p&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
+&lt;ol start=&quot;11&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;À l’aide du cours « &lt;a href=&quot;https://drive.google.com/file/d/1xcPb2xCBeezCm0nbsbHxQMvAAdICOvBB/view&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;strong&gt;Transmission de mouvements&lt;/strong&gt;&lt;/a&gt; », écrire le rapport &lt;strong&gt;r = N₇ / Nₘ&lt;/strong&gt; en fonction des nombres de dents, puis le calculer. Préciser ensuite le sens de rotation de la sortie par rapport au moteur. Expliquer pourquoi deux roues solidaires d’un même arbre ont la même vitesse (indice: voir les liaisons mécaniques).&lt;/li&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Dans le cas où la &lt;strong&gt;roue 7&lt;/strong&gt; doit tourner à la vitesse trouvée à la &lt;strong&gt;question 8&lt;/strong&gt;, calculer la vitesse du moteur nécessaire. Préciser pourquoi cette valeur ne doit pas être interprétée comme une vitesse constante des deux moteurs pendant tout suivi par une monture azimutale.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;details style=&quot;padding: 10px 0; margin: 18px 0; border: 0;&quot;&gt;
+&lt;summary style=&quot;font-size: 18pt; color: #0000ff; font-weight: bold; cursor: pointer;&quot;&gt;Repères pour lire le schéma&lt;/summary&gt;
+&lt;p style=&quot;font-size: 18pt; color: #ff6600; text-align: center; font-weight: bold; margin: 24px 0;&quot;&gt;Les contacts sont : M → 1 ; 1′ → 2 ; 2′ → 3 ; 3′ → 4 ; 4′ → 5 ; 5′ → 6 ; 6′ → 7. Les roues 1 et 1′, puis 2 et 2′, etc., sont solidaires. Les vitesses sont prises en valeur absolue dans le calcul du rapport ; le sens est étudié séparément.&lt;/p&gt;
+&lt;/details&gt;&lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
                 <int value="4"></int>
                 <string role="key" value="exe.engine.field.FieldWithResources.persistenceVersion"></string>
@@ -3126,7 +3168,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="242"></int>
+                       <int value="289"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -3140,7 +3182,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="17_17_0.0"></unicode>
+                     <unicode value="17_17_0.1"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="68">
                       <dictionary>
@@ -3151,7 +3193,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="chaine.jpg"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\chaine.jpg"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\chaine.jpg"></string>
                        <string role="key" value="checksum"></string>
                        <string value="9fd5ea9a68db391e44c44290ac94984b"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -3180,7 +3222,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="1"></int>
+                <int value="2"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="60"></reference>
                </dictionary>
@@ -3245,7 +3287,15 @@
                 <string role="key" value="anchors_linked_from_fields"></string>
                 <dictionary></dictionary>
                 <string role="key" value="content_w_resourcePaths"></string>
-                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:14pt;line-height:1.55;color:#000000&quot;&gt;&lt;h2 style=&quot;color:#0000ff;font-size:24pt;font-weight:bold;margin:30px 0 18px&quot;&gt;Vérifier par simulation&lt;/h2&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;Le simulateur démarre sur des dentures d’essai. &lt;strong&gt;Cliquer sur « Dentures du télescope » avant de vérifier le mécanisme réel.&lt;/strong&gt; La roue 7 conserve toujours 186 dents.&lt;/p&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;13&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Charger les dentures du télescope, choisir &lt;strong&gt;10 000 tr/min&lt;/strong&gt; et lancer &lt;strong&gt;« Mesurer 1 tour de sortie »&lt;/strong&gt;. Noter la durée T en secondes. Calculer N₇ = 60 / T, puis le rapport N₇ / Nₘ et comparer à la question 11. Enfin, passer en &lt;strong&gt;vitesse d’essai&lt;/strong&gt;, choisir deux valeurs entre 2 et 25 tr/min et expliquer leur effet sur la vitesse de sortie. Vérifier au besoin en affichant les vitesses et rapports.&lt;/li&gt;&lt;/ol&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;&lt;a href=&quot;resources/engrenages.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;↗ Ouvrir le simulateur d’engrenages en grand&lt;/a&gt;&lt;/p&gt;&lt;iframe src=&quot;resources/engrenages.html&quot; title=&quot;Simulateur d’engrenages&quot; width=&quot;100%&quot; height=&quot;1180&quot; loading=&quot;lazy&quot; style=&quot;border:0;display:block;width:100%;background:#e8f1f7&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;"></unicode>
+                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family: Helvetica,Arial,sans-serif; font-size: 14pt; line-height: 1.55; color: #000000;&quot;&gt;
+&lt;h2 style=&quot;color: #0000ff; font-size: 24pt; font-weight: bold; margin: 30px 0 18px;&quot;&gt;Vérifier par simulation&lt;/h2&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;Le simulateur démarre sur des dentures d’essai. &lt;strong&gt;Cliquer sur « Dentures du télescope » avant de vérifier le mécanisme réel.&lt;/strong&gt; La roue 7 conserve toujours 186 dents.&lt;/p&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
+&lt;ol start=&quot;13&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Charger les dentures du télescope, choisir &lt;strong&gt;Nₘ = 10 000 tr/min&lt;/strong&gt; et lancer &lt;strong&gt;« Mesurer 1 tour de sortie »&lt;/strong&gt;. Noter la durée T en secondes. Calculer N₇ = 60 / T, puis le rapport &lt;strong&gt;r = N₇ / N&lt;/strong&gt;ₘ et comparer à la &lt;strong&gt;question 11&lt;/strong&gt;. Enfin, passer en &lt;strong&gt;vitesse d’essai&lt;/strong&gt;, choisir deux valeurs entre 2 et 25 tr/min et expliquer leur effet sur la vitesse de sortie. Vérifier au besoin en affichant les vitesses et rapports.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;&lt;a href=&quot;resources/engrenages.html&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;↗ Ouvrir le simulateur d’engrenages en grand&lt;/a&gt;&lt;/p&gt;
+&lt;iframe width=&quot;100%&quot; height=&quot;1180&quot; style=&quot;border: 0; display: block; width: 100%; background: #e8f1f7;&quot; src=&quot;resources/engrenages.html&quot; title=&quot;Simulateur d’engrenages&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
                 <int value="4"></int>
                 <string role="key" value="exe.engine.field.FieldWithResources.persistenceVersion"></string>
@@ -3265,7 +3315,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="248"></int>
+                       <int value="295"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -3279,7 +3329,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="18_18_0.0"></unicode>
+                     <unicode value="18_18_0.2"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="71">
                       <dictionary>
@@ -3290,7 +3340,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="engrenages.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\engrenages.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\engrenages.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="7f84b52b94415017768b1892b6802947"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -3317,7 +3367,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="249"></int>
+                       <int value="296"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -3331,7 +3381,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="18_18_0.1"></unicode>
+                     <unicode value="18_18_0.3"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="72">
                       <dictionary>
@@ -3342,7 +3392,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="engrenages.html"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\engrenages.html"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\engrenages.html"></string>
                        <string role="key" value="checksum"></string>
                        <string value="7f84b52b94415017768b1892b6802947"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -3371,7 +3421,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="2"></int>
+                <int value="4"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="60"></reference>
                </dictionary>
@@ -3485,7 +3535,7 @@
 &lt;/figure&gt;
 &lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
 &lt;ol start=&quot;14&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
-&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Rédiger sur votre copie le protocole expérimental permettant de déterminer la vitesse angulaire du télescope à partir du déplacement du point lumineux sur le tableau. Préciser les grandeurs à mesurer, le matériel utilisé et les étapes de la manipulation. Vérifier que l’azimut reste fixe pendant les mesures.&lt;/li&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Rédiger sur votre copie le protocole expérimental (les étapes principales de la mise en place de l'expérience) permettant de déterminer la vitesse angulaire du télescope à partir du déplacement du point lumineux sur le tableau. Préciser les grandeurs à mesurer, le matériel utilisé et les étapes de la manipulation. Vérifier que l’azimut reste fixe pendant les mesures.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
@@ -3507,7 +3557,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="254"></int>
+                       <int value="301"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -3521,7 +3571,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="19_19_0.0"></unicode>
+                     <unicode value="19_19_0.4"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="76">
                       <dictionary>
@@ -3532,7 +3582,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="experience.jpg"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\experience.jpg"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\experience.jpg"></string>
                        <string role="key" value="checksum"></string>
                        <string value="f77dcc4199e549afb73d14cba6768a54"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -3559,7 +3609,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="260"></int>
+                       <int value="307"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -3573,7 +3623,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="19_19_0.1"></unicode>
+                     <unicode value="19_19_0.5"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="77">
                       <dictionary>
@@ -3584,7 +3634,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="logo_lycee_2026.png"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                        <string role="key" value="checksum"></string>
                        <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -3611,7 +3661,7 @@
                      <instance class="exe.engine.field.TextField">
                       <dictionary>
                        <string role="key" value="_id"></string>
-                       <int value="279"></int>
+                       <int value="315"></int>
                        <string role="key" value="_idevice"></string>
                        <none></none>
                        <string role="key" value="_instruc"></string>
@@ -3625,7 +3675,7 @@
                       </dictionary>
                      </instance>
                      <string role="key" value="_id"></string>
-                     <unicode value="19_19_0.3"></unicode>
+                     <unicode value="19_19_0.6"></unicode>
                      <string role="key" value="_imageResource"></string>
                      <instance class="exe.engine.resource.Resource" reference="78">
                       <dictionary>
@@ -3636,7 +3686,7 @@
                        <string role="key" value="_storageName"></string>
                        <string value="Nouveau_logo.JPG"></string>
                        <string role="key" value="_userName"></string>
-                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                       <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
                        <string role="key" value="checksum"></string>
                        <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
                        <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -3665,7 +3715,7 @@
                 <string role="key" value="intlinks_to_anchors"></string>
                 <dictionary></dictionary>
                 <string role="key" value="nextImageId"></string>
-                <int value="4"></int>
+                <int value="7"></int>
                 <string role="key" value="parentNode"></string>
                 <reference key="75"></reference>
                </dictionary>
@@ -3732,7 +3782,18 @@
                 <string role="key" value="anchors_linked_from_fields"></string>
                 <dictionary></dictionary>
                 <string role="key" value="content_w_resourcePaths"></string>
-                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family:Helvetica,Arial,sans-serif;font-size:14pt;line-height:1.55;color:#000000&quot;&gt;&lt;h2 style=&quot;color:#0000ff;font-size:24pt;font-weight:bold;margin:30px 0 18px&quot;&gt;Mesurer et exploiter&lt;/h2&gt;&lt;p style=&quot;font-size:14pt;font-weight:bold;color:#339966;padding-left:60px;margin-top:24px&quot;&gt;Travail demandé&lt;/p&gt;&lt;ol start=&quot;15&quot; style=&quot;font-size:14pt;font-weight:bold;color:#339966;margin:12px 0 20px 90px;padding-left:22px&quot;&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Construire un tableau et relever &lt;strong&gt;au moins trois couples (t, y)&lt;/strong&gt;, avec leurs unités. Mesurer D. Le repère y = 0 est l’horizontale passant par le pivot dans le modèle simplifié. Pour chaque position, calculer α = arctan(y / D), avec la calculatrice en degrés. Sur l’intervalle le plus long, calculer θ = |αfinal − αinitial|, puis la vitesse moyenne ω = θ / Δt en °/s.&lt;/li&gt;&lt;li style=&quot;margin:12px 0;padding-left:4px&quot;&gt;Comparer cette vitesse à la référence de la question 8. Calculer l’écart relatif en pourcentage et commenter la précision. Citer deux sources d’écart possibles.&lt;/li&gt;&lt;/ol&gt;&lt;details style=&quot;padding:10px 0;margin:18px 0;border:0&quot;&gt;&lt;summary style=&quot;font-size:18pt;color:#0000ff;font-weight:bold;cursor:pointer&quot;&gt;Modèle géométrique et calcul de l’écart&lt;/summary&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;On assimile la direction du faisceau à une droite passant par le pivot, et on suppose le tableau vertical et la distance horizontale D constante. Le déport réel du pointeur constitue une approximation à discuter. Si le point de départ n’est pas à y = 0, calculer les deux angles avant de les soustraire : ne pas utiliser directement arctan((yfinal − yinitial) / D).&lt;/p&gt;&lt;p style=&quot;;font-size:14pt;margin:12px 0 16px;padding-left:30px&quot;&gt;Écart relatif = |ωmesurée − ωréférence| / |ωréférence| × 100.&lt;/p&gt;&lt;/details&gt;&lt;/div&gt;"></unicode>
+                <unicode content="true" value="&lt;div class=&quot;exe-text&quot; style=&quot;font-family: Helvetica,Arial,sans-serif; font-size: 14pt; line-height: 1.55; color: #000000;&quot;&gt;
+&lt;h2 style=&quot;color: #0000ff; font-size: 24pt; font-weight: bold; margin: 30px 0 18px;&quot;&gt;Mesurer et exploiter&lt;/h2&gt;
+&lt;p style=&quot;font-size: 14pt; font-weight: bold; color: #339966; padding-left: 60px; margin-top: 24px;&quot;&gt;Travail demandé&lt;/p&gt;
+&lt;ol start=&quot;15&quot; style=&quot;font-size: 14pt; font-weight: bold; color: #339966; margin: 12px 0 20px 90px; padding-left: 22px;&quot;&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Lorsque le point lumineux est en haut du tableau, relever &lt;strong&gt;le couple (t, y)&lt;/strong&gt;, avec leurs unités. Mesurer &lt;strong&gt;D&lt;/strong&gt;. Le repère y = 0 est l’horizontale passant par le pivot dans le modèle simplifié. Calculer α = arctan(y / D), avec la calculatrice en degrés. Sur l’intervalle le plus long, calculer θ = |αfinal − αinitial|, puis la vitesse moyenne ω = θ / Δt en °/s.&lt;/li&gt;
+&lt;li style=&quot;margin: 12px 0; padding-left: 4px;&quot;&gt;Comparer cette vitesse à la référence de la &lt;strong&gt;question 8&lt;/strong&gt;: Calculer l’écart relatif en pourcentage entre la valeur mesurée et la valeur attendue (question 8). Commenter la précision. Citer deux sources d’écart possibles.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;details style=&quot;padding: 10px 0; margin: 18px 0; border: 0;&quot;&gt;
+&lt;summary style=&quot;font-size: 18pt; color: #0000ff; font-weight: bold; cursor: pointer;&quot;&gt;Modèle géométrique et calcul de l’écart&lt;/summary&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;On assimile la direction du faisceau à une droite passant par le pivot, et on suppose le tableau vertical et la distance horizontale D constante. Le déport réel du pointeur constitue une approximation à discuter. Si le point de départ n’est pas à y = 0, calculer les deux angles avant de les soustraire : ne pas utiliser directement arctan((yfinal − yinitial) / D).&lt;/p&gt;
+&lt;p style=&quot;;font-size: 14pt; margin: 12px 0 16px; padding-left: 30px;&quot;&gt;Écart relatif = |ωmesurée − ωréférence| / |ωréférence| × 100.&lt;/p&gt;
+&lt;/details&gt;&lt;/div&gt;"></unicode>
                 <string role="key" value="exe.engine.field.Field.persistenceVersion"></string>
                 <int value="4"></int>
                 <string role="key" value="exe.engine.field.FieldWithResources.persistenceVersion"></string>
@@ -3997,7 +4058,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="243"></int>
+                    <int value="290"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4011,7 +4072,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="22_22_0.0"></unicode>
+                  <unicode value="22_22_0.6"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="86">
                    <dictionary>
@@ -4022,7 +4083,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="coupe_optique.jpg"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\coupe_optique.jpg"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\coupe_optique.jpg"></string>
                     <string role="key" value="checksum"></string>
                     <string value="4978abdc954904c442f2c563e7e18c3b"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4049,7 +4110,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="246"></int>
+                    <int value="293"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4063,7 +4124,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="22_22_0.1"></unicode>
+                  <unicode value="22_22_0.7"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="87">
                    <dictionary>
@@ -4074,7 +4135,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="diametre_focale.html"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\diametre_focale.html"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\diametre_focale.html"></string>
                     <string role="key" value="checksum"></string>
                     <string value="ba2fb6b799fa49b9bb34c8c71105714f"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4101,7 +4162,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="247"></int>
+                    <int value="294"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4115,7 +4176,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="22_22_0.2"></unicode>
+                  <unicode value="22_22_0.8"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="88">
                    <dictionary>
@@ -4126,7 +4187,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="distance_focale.png"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\distance_focale.png"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\distance_focale.png"></string>
                     <string role="key" value="checksum"></string>
                     <string value="8ad2183d2e51b10fa183737eb711f0bd"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4153,7 +4214,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="261"></int>
+                    <int value="308"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4167,7 +4228,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="22_22_0.3"></unicode>
+                  <unicode value="22_22_0.9"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="89">
                    <dictionary>
@@ -4178,7 +4239,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="logo_lycee_2026.png"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\logo_lycee_2026.png"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\logo_lycee_2026.png"></string>
                     <string role="key" value="checksum"></string>
                     <string value="8daa0364253a0c34cefe6a780c340f21"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4205,7 +4266,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="284"></int>
+                    <int value="316"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4219,7 +4280,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="22_22_0.5"></unicode>
+                  <unicode value="22_22_0.10"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="90">
                    <dictionary>
@@ -4230,7 +4291,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="Nouveau_logo.JPG"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpymatmy.eXe\\previews\\allyourbase\\Nouveau_logo.JPG"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Nouveau_logo.JPG"></string>
                     <string role="key" value="checksum"></string>
                     <string value="47b3733988758e6005aaf0b50fc93dc5"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4259,7 +4320,7 @@
              <string role="key" value="intlinks_to_anchors"></string>
              <dictionary></dictionary>
              <string role="key" value="nextImageId"></string>
-             <int value="6"></int>
+             <int value="11"></int>
              <string role="key" value="parentNode"></string>
              <reference key="85"></reference>
             </dictionary>
@@ -4432,7 +4493,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="241"></int>
+                    <int value="288"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4446,7 +4507,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="24_24_0.0"></unicode>
+                  <unicode value="24_24_0.5"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="95">
                    <dictionary>
@@ -4457,7 +4518,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="azimutale.html"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\azimutale.html"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\azimutale.html"></string>
                     <string role="key" value="checksum"></string>
                     <string value="05bf01a90197b532aa0f3bbb0294fa78"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4484,7 +4545,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="250"></int>
+                    <int value="297"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4498,7 +4559,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="24_24_0.1"></unicode>
+                  <unicode value="24_24_0.6"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="96">
                    <dictionary>
@@ -4509,7 +4570,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="engrenages.html"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\engrenages.html"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\engrenages.html"></string>
                     <string role="key" value="checksum"></string>
                     <string value="7f84b52b94415017768b1892b6802947"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4536,7 +4597,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="253"></int>
+                    <int value="300"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4550,7 +4611,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="24_24_0.2"></unicode>
+                  <unicode value="24_24_0.7"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="97">
                    <dictionary>
@@ -4561,7 +4622,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="equatoriale.html"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\equatoriale.html"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\equatoriale.html"></string>
                     <string role="key" value="checksum"></string>
                     <string value="4349d5b916be8df24e8fbca5d4ccbfcd"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4588,7 +4649,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="262"></int>
+                    <int value="309"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4602,7 +4663,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="24_24_0.3"></unicode>
+                  <unicode value="24_24_0.8"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="98">
                    <dictionary>
@@ -4613,7 +4674,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="Notice_Nexstar_SLT.pdf"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\Notice_Nexstar_SLT.pdf"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\Notice_Nexstar_SLT.pdf"></string>
                     <string role="key" value="checksum"></string>
                     <string value="3ac43e5f0eb03d51e34328e4854dc1f3"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4640,7 +4701,7 @@
                   <instance class="exe.engine.field.TextField">
                    <dictionary>
                     <string role="key" value="_id"></string>
-                    <int value="270"></int>
+                    <int value="324"></int>
                     <string role="key" value="_idevice"></string>
                     <none></none>
                     <string role="key" value="_instruc"></string>
@@ -4654,7 +4715,7 @@
                    </dictionary>
                   </instance>
                   <string role="key" value="_id"></string>
-                  <unicode value="24_24_0.4"></unicode>
+                  <unicode value="24_24_0.9"></unicode>
                   <string role="key" value="_imageResource"></string>
                   <instance class="exe.engine.resource.Resource" reference="99">
                    <dictionary>
@@ -4665,7 +4726,7 @@
                     <string role="key" value="_storageName"></string>
                     <string value="TP_Telescope_Schemas_a_Decouper.pdf"></string>
                     <string role="key" value="_userName"></string>
-                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmppznrnb\\TP_Telescope_Schemas_a_Decouper.pdf"></string>
+                    <string value="c:\\users\\admin\\appdata\\local\\temp\\tmpf9rvmh\\TP_Telescope_Schemas_a_Decouper.pdf"></string>
                     <string role="key" value="checksum"></string>
                     <string value="a32fed6e34593d7bce15f48317e1de71"></string>
                     <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -4694,7 +4755,7 @@
              <string role="key" value="intlinks_to_anchors"></string>
              <dictionary></dictionary>
              <string role="key" value="nextImageId"></string>
-             <int value="5"></int>
+             <int value="10"></int>
              <string role="key" value="parentNode"></string>
              <reference key="85"></reference>
             </dictionary>
@@ -4783,7 +4844,7 @@
   <string role="key" value="backgroundImgTile"></string>
   <bool value="0"></bool>
   <string role="key" value="currentNode"></string>
-  <reference key="85"></reference>
+  <reference key="75"></reference>
   <string role="key" value="dublinCore"></string>
   <instance class="exe.engine.package.DublinCore">
    <dictionary>
@@ -6134,12 +6195,12 @@
    </list>
    <string role="key" value="47b3733988758e6005aaf0b50fc93dc5"></string>
    <list>
-    <reference key="65"></reference>
-    <reference key="78"></reference>
-    <reference key="44"></reference>
-    <reference key="28"></reference>
+    <reference key="6"></reference>
     <reference key="19"></reference>
-    <reference key="7"></reference>
+    <reference key="28"></reference>
+    <reference key="43"></reference>
+    <reference key="63"></reference>
+    <reference key="78"></reference>
     <reference key="90"></reference>
    </list>
    <string role="key" value="4978abdc954904c442f2c563e7e18c3b"></string>
@@ -6148,7 +6209,7 @@
    </list>
    <string role="key" value="6af214e553006157d2f37e3292675c99"></string>
    <list>
-    <reference key="63"></reference>
+    <reference key="64"></reference>
    </list>
    <string role="key" value="7f84b52b94415017768b1892b6802947"></string>
    <list>
@@ -6181,7 +6242,7 @@
    </list>
    <string role="key" value="b4a02ef4867181e0071e837eaf6c84e5"></string>
    <list>
-    <reference key="64"></reference>
+    <reference key="65"></reference>
    </list>
    <string role="key" value="ba2fb6b799fa49b9bb34c8c71105714f"></string>
    <list>
@@ -6195,11 +6256,11 @@
    </list>
    <string role="key" value="c97dc4a4467a253d745609806735a266"></string>
    <list>
-    <reference key="43"></reference>
+    <reference key="44"></reference>
    </list>
    <string role="key" value="d953617e16fc89f8f05002e2525fe298"></string>
    <list>
-    <reference key="6"></reference>
+    <reference key="7"></reference>
    </list>
    <string role="key" value="f77dcc4199e549afb73d14cba6768a54"></string>
    <list>
